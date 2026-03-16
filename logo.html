@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logo Valle Cef</title>
+
+<style>
+    body{
+        margin:0;
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:#0f172a;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+
+    .logo{
+        font-size:60px;
+        font-weight:800;
+        letter-spacing:4px;
+        text-transform:uppercase;
+        color:white;
+        position:relative;
+    }
+
+    .logo span{
+        color:#22c55e;
+    }
+
+    .logo::after{
+        content:"";
+        position:absolute;
+        left:0;
+        bottom:-10px;
+        width:100%;
+        height:4px;
+        background:linear-gradient(90deg,#22c55e,#4ade80,#22c55e);
+        border-radius:2px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="logo">
+    Valle <span>Cef</span>
+</div>
+
+</body>
+</html>
